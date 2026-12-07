@@ -12,3 +12,4 @@ data/
 
 # HLTV page HTML is not redistributed (test fixtures stay local)
 tests/hltv/fixtures/
+*.egg-info/
