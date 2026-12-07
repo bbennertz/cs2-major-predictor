@@ -7,7 +7,7 @@ name = "cs2pred"
 version = "0.1.0"
 description = "CS2 Major playoff predictor: round -> map -> series -> title via dynamic programming"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = [
   "curl_cffi", "polars", "pyarrow", "pandas", "numpy", "scipy", "scikit-learn",
   "lightgbm", "xgboost", "plotly", "streamlit", "awpy", "huggingface_hub", "selectolax", "pyyaml",
