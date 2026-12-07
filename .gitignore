@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+*.dem
+*.rar
+*.zip
+.env
+.streamlit/secrets.toml
+
+# HLTV page HTML is not redistributed (test fixtures stay local)
+tests/hltv/fixtures/
